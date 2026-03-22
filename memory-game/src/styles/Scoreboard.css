@@ -1,0 +1,10 @@
+.scoreboard {
+  margin-bottom: 20px;
+}
+
+.scores {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 18px;
+}
